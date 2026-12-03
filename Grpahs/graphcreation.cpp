@@ -35,7 +35,7 @@ class graph{
 
 int main(){
     int n;
-    cout<<"Enter the number of edges"<<endl;
+    cout<<"Enter the number of vertices"<<endl;
     cin>>n;
 
     int m;
@@ -45,7 +45,7 @@ int main(){
     graph<int> g;
 
     for(int i=0; i<m; i++){
-        
+
         int u, v;
         cin>>u>>v;
         // creating an undirected graph
